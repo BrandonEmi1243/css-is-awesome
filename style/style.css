@@ -1,0 +1,25 @@
+.hola {
+    background-color: #fff;
+    border: 2px solid black;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 28px;
+    line-height: 0.34;
+    width: 200px;
+    height: 200px;
+}
+
+body {
+    background-color: #09f;
+}
+
+section {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+
+
+
+.hola2 {
+    padding-left: 10px;
+}
