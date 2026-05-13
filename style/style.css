@@ -10,6 +10,7 @@
 
 body {
     background-color: #09f;
+    overflow: hidden;
 }
 
 section {
